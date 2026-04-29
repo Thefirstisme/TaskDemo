@@ -1,0 +1,10 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: book-catalog-service
+
+logging:
+  level:
+    com.ai.bookcatalog: DEBUG

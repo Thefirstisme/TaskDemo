@@ -1,0 +1,10 @@
+server:
+  port: 0
+
+spring:
+  application:
+    name: book-catalog-service-test
+
+logging:
+  level:
+    com.ai.bookcatalog: INFO
